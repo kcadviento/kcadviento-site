@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found | KC Adviento-Lee</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+    <div class="container">
+        <section class="hero">
+            <h1>404</h1>
+            <p class="tagline">This page didn't pass the access review.</p>
+            <p class="mission">The link may be old, or the page may have moved.</p>
+            <div class="links" style="justify-content:center;display:flex;gap:16px;margin-top:24px">
+                <a href="/" class="email-btn">← Back to home</a>
+            </div>
+        </section>
+    </div>
+    <script>
+        const t = localStorage.getItem('theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+    </script>
+</body>
+</html>

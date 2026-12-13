@@ -45,8 +45,7 @@
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
             border-bottom: 1px solid var(--border);
-            transform: translateY(-100%);
-            transition: transform 0.3s ease, background 0.3s;
+            transition: background 0.3s;
         }
         nav.visible { transform: translateY(0); }
         nav .nav-inner {
@@ -329,6 +328,7 @@
             transition: opacity 0.2s;
         }
         .links a:hover { opacity: 0.7; }
+        .links a.email-btn,
         .email-btn {
             display: inline-flex;
             align-items: center;
@@ -343,6 +343,7 @@
             transition: opacity 0.2s;
         }
         .email-btn:hover { opacity: 0.85; }
+        [data-theme="dark"] .links a.email-btn { color: #0f0f0f; }
 
         /* Resume Download */
         .resume-btn {
@@ -389,7 +390,11 @@
 
         /* Mobile */
         @media (max-width: 600px) {
-            .hero { padding: 100px 0 40px; }
+            .hero { padding: 84px 0 32px; }
+            .headshot { width: 104px; height: 104px; }
+            .hero-photo { margin-bottom: 16px; }
+            .hero .tagline { font-size: 0.95rem; margin-bottom: 10px; }
+            .hero .mission { margin-bottom: 12px; }
             .hero h1 { font-size: 2rem; }
             .hero .mission { font-size: 1rem; }
             .what-i-do { grid-template-columns: 1fr; }
