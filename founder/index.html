@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,53 +15,59 @@
     <meta name="twitter:image" content="https://kcadviento.com/og-image.jpg">
     <meta name="twitter:title" content="KC Adviento-Lee | Founder, OJT Connect">
     <meta name="twitter:description" content="Co-founder and CTO of OJT Connect, a B2B SaaS platform and managed workforce placement service connecting Filipino students with local and international employers.">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'><rect width='12' height='12' fill='%231d4e9e'/><circle cx='20' cy='6' r='6' fill='%23d1362b'/><path d='M0 26 L12 14 L12 26Z' fill='%23f0b323'/><rect x='14' y='14' width='12' height='12' fill='%23141414'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/site.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/bauhaus.css">
 </head>
-<body>
-    <nav id="navbar">
-        <div class="nav-inner">
-            <a href="../" class="nav-name" style="color:inherit;text-decoration:none">KC Adviento-Lee</a>
-            <div class="nav-links">
-                <a href="../ai-governance/" class="nav-hide-mobile">AI Governance</a>
-                <a href="../education/" class="nav-hide-mobile">Education</a>
-                <a href="../founder/" class="nav-hide-mobile">Founder</a>
-                <a href="../builder/" class="nav-hide-mobile">Builder</a>
-                <a href="#connect">Connect</a>
-                <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode" id="themeBtn">☀️</button>
-            </div>
-        </div>
-    </nav>
-
-    <div class="container">
-        <section class="hero sub">
-            <h1>KC Adviento-Lee</h1>
-            <p class="tagline">Founder · EdTech · Workforce Placement</p>
-            <p class="mission">I co-founded OJT Connect, which connects Filipino students with local and international employers.</p>
-            <p class="location">Toronto, Canada 🇨🇦</p>
-            <div class="hats">
-                <a href="../">Home</a>
-                <a href="../ai-governance/">AI Governance</a>
+<body class="p-fou">
+    <header>
+        <div class="wrap">
+            <a class="mark" href="../"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="12" height="12" fill="#1d4e9e"/><circle cx="20" cy="6" r="6" fill="#d1362b"/><path d="M0 26 L12 14 L12 26Z" fill="#f0b323"/><rect x="14" y="14" width="12" height="12" fill="#141414"/></svg>
+                KC Adviento-Lee
+            </a>
+            <nav>
+                <a href="../ai-governance/">Governance</a>
                 <a href="../education/">Education</a>
-                <a href="../founder/" class="current">Founder</a>
+                <a href="../founder/" class="on">Founder</a>
                 <a href="../builder/">Builder</a>
+                <a href="#connect">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="wrap">
+        <section class="page-hero">
+            <div class="text">
+                <p class="eyebrow">Founder · EdTech · Workforce Placement</p>
+                <h1>Founder</h1>
+                <p class="mission">I co-founded OJT Connect, which connects Filipino students with local and international employers.</p>
+                <p class="who">KC Adviento-Lee · Toronto, Canada</p>
+            </div>
+            <div class="field">
+                <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 L60 60 L4 60 Z" fill="#f0b323"/></svg>
+                <span class="chip">Momentum</span>
             </div>
         </section>
+        <nav class="tabs" aria-label="Sections of the site">
+            <a href="../">Home</a>
+            <a href="../ai-governance/">Governance</a>
+            <a href="../education/">Education</a>
+            <a href="../founder/" class="current">Founder</a>
+            <a href="../builder/">Builder</a>
+        </nav>
+    </div>
 
-        <hr class="divider">
+    <main class="wrap inner">
 
-        <section id="about" class="about fade-in">
+        <section id="about" class="about">
             <h2>About</h2>
             <div class="about-content">
                 <p>Co-founder and CTO of OJT Connect, a B2B SaaS platform and managed workforce placement service. I own the platform, from architecture and database design to infrastructure, and build it on weekends alongside my role at Klick Health. Before OJT Connect, I co-founded F4RM, an 8-week mentorship and tech skills program.</p>
             </div>
         </section>
 
-        <hr class="divider">
-
-        <section id="experience" class="fade-in">
+        <section id="experience">
             <h2>Ventures</h2>
             <div class="roles">
                 <div class="role-card">
@@ -84,9 +90,7 @@
             </div>
         </section>
 
-        <hr class="divider">
-
-        <section class="fade-in">
+        <section>
             <h2>Media Coverage</h2>
             <div class="projects">
                 <div class="project-card featured">
@@ -97,9 +101,7 @@
             </div>
         </section>
 
-        <hr class="divider">
-
-        <section class="fade-in">
+        <section>
             <h2>Expertise</h2>
             <div class="tags">
                 <span class="tag">Platform Architecture</span>
@@ -110,24 +112,27 @@
                 <span class="tag">Employer Partnerships</span>
             </div>
         </section>
+    </main>
 
-        <hr class="divider">
-
-        <section id="connect" class="fade-in">
-            <h2>Connect</h2>
+    <section class="connect" id="connect">
+        <div class="wrap">
+            <h2>Let's <span>talk.</span></h2>
             <div class="links">
-                <a href="mailto:kc.adviento@gmail.com" class="email-btn">✉️ Get in Touch</a>
-                <a href="https://www.linkedin.com/in/kcadviento/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                <a href="https://www.goodreads.com/user/show/23249087-kc-adviento" target="_blank" rel="noopener noreferrer">Goodreads ↗</a>
-                <a href="https://ojtconnect.com" target="_blank" rel="noopener noreferrer">OJT Connect ↗</a>
+                <a class="btn primary" href="mailto:kc.adviento@gmail.com">Get in touch</a>
+                <a class="btn" href="https://www.linkedin.com/in/kcadviento/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a class="btn" href="https://ojtconnect.com" target="_blank" rel="noopener noreferrer">OJT Connect ↗</a>
+                <a class="btn" href="https://www.goodreads.com/user/show/23249087-kc-adviento" target="_blank" rel="noopener noreferrer">Goodreads ↗</a>
             </div>
-        </section>
+            <p class="addr">kc.adviento@gmail.com</p>
+        </div>
+    </section>
+    <footer><div class="wrap"><span>© 2026 KC Adviento-Lee</span><span>Form follows function.</span></div></footer>
 
-        <footer>
-            <p>© 2026 KC Adviento-Lee. All rights reserved.</p>
-        </footer>
-    </div>
-
-    <script src="../assets/site.js"></script>
+    <script>
+        function togglePrevious() {
+            document.getElementById('previousRoles').classList.toggle('open');
+            document.querySelector('.previous-toggle').classList.toggle('open');
+        }
+    </script>
 </body>
 </html>
