@@ -7,138 +7,20 @@
     <meta name="robots" content="noindex, nofollow">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --paper: #f3f0e8;
-            --ink: #141414;
-            --muted: #4a4741;
-            --red: #d1362b;
-            --blue: #1d4e9e;
-            --yellow: #f0b323;
-            --rule: 3px solid var(--ink);
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Jost', system-ui, sans-serif;
-            background: var(--paper);
-            color: var(--ink);
-            line-height: 1.55;
-            -webkit-font-smoothing: antialiased;
-        }
-        a { color: inherit; }
-        .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
-
-        /* Top bar */
-        header { border-bottom: var(--rule); position: sticky; top: 0; background: var(--paper); z-index: 10; }
-        header .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
-        .mark { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; font-size: 0.95rem; }
-        .mark svg { display: block; }
-        nav { display: flex; gap: 28px; }
-        nav a { text-decoration: none; font-weight: 500; font-size: 0.92rem; text-transform: uppercase; letter-spacing: 0.06em; }
-        nav a:hover { color: var(--red); }
-
-        /* Hero: asymmetric grid */
-        .hero { display: grid; grid-template-columns: 7fr 5fr; border-bottom: var(--rule); }
-        .hero-text { padding: 72px 48px 64px 0; border-right: var(--rule); }
-        .eyebrow { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 28px; }
-        h1 { font-size: clamp(3rem, 7.5vw, 6.2rem); line-height: 0.92; font-weight: 800; letter-spacing: -0.03em; text-transform: uppercase; }
-        h1 .r { color: var(--red); }
-        .mission { font-size: 1.45rem; font-weight: 500; margin-top: 36px; max-width: 30ch; line-height: 1.3; }
-        .mission b { background: var(--yellow); padding: 0 4px; font-weight: 600; }
-        .loc { margin-top: 24px; font-size: 0.95rem; color: var(--muted); letter-spacing: 0.04em; }
-
-        .hero-art { position: relative; min-height: 460px; overflow: hidden; }
-        .hero-art .sq { position: absolute; left: 0; top: 0; width: 46%; height: 42%; background: var(--blue); }
-        .hero-art .tri { position: absolute; right: 0; bottom: 0; width: 0; height: 0; border-left: 180px solid transparent; border-bottom: 180px solid var(--yellow); }
-        .hero-art .bar { position: absolute; left: 0; bottom: 64px; width: 38%; height: 14px; background: var(--ink); }
-        .hero-art .photo { position: absolute; left: 50%; top: 50%; width: 300px; height: 300px; transform: translate(-42%, -50%); border-radius: 50%; overflow: hidden; border: 6px solid var(--ink); background: var(--red); }
-        .hero-art .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
-        .hero-art .dot { position: absolute; right: 48px; top: 40px; width: 56px; height: 56px; border-radius: 50%; background: var(--red); }
-
-        /* Section heading */
-        .sec-head { display: flex; align-items: baseline; gap: 18px; padding: 56px 0 28px; }
-        .sec-head .num { font-weight: 800; font-size: 1rem; color: var(--red); }
-        .sec-head h2 { font-size: 1.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; }
-
-        /* Role grid */
-        .roles { display: grid; grid-template-columns: repeat(4, 1fr); border: var(--rule); }
-        .role { display: flex; flex-direction: column; padding: 28px 24px 24px; text-decoration: none; border-right: var(--rule); min-height: 320px; transition: background 0.2s, color 0.2s; }
-        .role:last-child { border-right: none; }
-        .role svg { width: 64px; height: 64px; margin-bottom: 28px; }
-        .role .k { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
-        .role h3 { font-size: 1.35rem; font-weight: 700; line-height: 1.15; margin: 6px 0 12px; }
-        .role p { font-size: 0.98rem; color: var(--muted); flex: 1; }
-        .role .go { margin-top: 20px; font-weight: 600; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.08em; }
-        .role:hover { color: var(--paper); }
-        .role:hover p, .role:hover .k { color: var(--paper); }
-        .role:hover svg * { fill: var(--paper); }
-        .role.gov:hover { background: var(--blue); }
-        .role.edu:hover { background: var(--red); }
-        .role.fou:hover { background: var(--ink); }
-        .role.bld:hover { background: var(--yellow); color: var(--ink); }
-        .role.bld:hover p, .role.bld:hover .k { color: var(--ink); }
-        .role.bld:hover svg * { fill: var(--ink); }
-
-        /* About */
-        .about { display: grid; grid-template-columns: 1fr 2fr; gap: 0; border-top: var(--rule); margin-top: 64px; }
-        .about .label { padding: 40px 32px 40px 0; border-right: var(--rule); }
-        .about .label h2 { font-size: 1.9rem; font-weight: 700; text-transform: uppercase; }
-        .about .label .sw { display: flex; gap: 8px; margin-top: 20px; }
-        .about .label .sw i { width: 22px; height: 22px; display: block; }
-        .about .body { padding: 40px 0 40px 40px; font-size: 1.2rem; line-height: 1.6; max-width: 62ch; }
-
-        /* Connect */
-        .connect { background: var(--ink); color: var(--paper); margin-top: 0; }
-        .connect .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px; padding-top: 56px; padding-bottom: 56px; }
-        .connect h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; text-transform: uppercase; line-height: 1; }
-        .connect h2 span { color: var(--yellow); }
-        .connect .links { display: flex; flex-wrap: wrap; gap: 12px; }
-        .btn { display: inline-block; padding: 14px 22px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.88rem; text-decoration: none; border: 2px solid var(--paper); }
-        .btn.primary { background: var(--red); border-color: var(--red); color: #fff; }
-        .btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
-        footer { background: var(--ink); color: #9a968d; font-size: 0.85rem; border-top: 1px solid #333; }
-        footer .wrap { padding-top: 18px; padding-bottom: 18px; display: flex; justify-content: space-between; }
-
-        .preview-flag { position: fixed; bottom: 16px; right: 16px; background: var(--yellow); color: var(--ink); font-weight: 700; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 8px 12px; border: 2px solid var(--ink); z-index: 20; }
-
-        @media (max-width: 900px) {
-            .roles { grid-template-columns: 1fr 1fr; }
-            .role:nth-child(2) { border-right: none; }
-            .role:nth-child(-n+2) { border-bottom: var(--rule); }
-        }
-        @media (max-width: 720px) {
-            .wrap { padding: 0 20px; }
-            nav { display: none; }
-            .hero { grid-template-columns: 1fr; }
-            .hero-text { border-right: none; border-bottom: var(--rule); padding: 40px 0 36px; }
-            .hero-art { min-height: 300px; }
-            .hero-art .photo { width: 210px; height: 210px; }
-            .hero-art .tri { border-left-width: 110px; border-bottom-width: 110px; }
-            .mission { font-size: 1.2rem; margin-top: 24px; }
-            .roles { grid-template-columns: 1fr; }
-            .role { border-right: none; border-bottom: var(--rule); min-height: 0; }
-            .role:last-child { border-bottom: none; }
-            .role svg { width: 44px; height: 44px; margin-bottom: 16px; }
-            .about { grid-template-columns: 1fr; }
-            .about .label { border-right: none; border-bottom: var(--rule); padding: 28px 0 20px; }
-            .about .body { padding: 24px 0 40px; font-size: 1.05rem; }
-            .connect .wrap { grid-template-columns: 1fr; }
-            footer .wrap { flex-direction: column; gap: 4px; }
-        }
-    </style>
+    <link rel="stylesheet" href="bauhaus.css">
 </head>
 <body>
     <header>
         <div class="wrap">
-            <a class="mark" href="../../">
+            <a class="mark" href="index.html">
                 <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="12" height="12" fill="#1d4e9e"/><circle cx="20" cy="6" r="6" fill="#d1362b"/><path d="M0 26 L12 14 L12 26Z" fill="#f0b323"/><rect x="14" y="14" width="12" height="12" fill="#141414"/></svg>
                 KC Adviento-Lee
             </a>
             <nav>
-                <a href="../../ai-governance/">Governance</a>
-                <a href="../../education/">Education</a>
-                <a href="../../founder/">Founder</a>
-                <a href="../../builder/">Builder</a>
+                <a href="ai-governance/index.html">Governance</a>
+                <a href="education/index.html">Education</a>
+                <a href="founder/index.html">Founder</a>
+                <a href="builder/index.html">Builder</a>
                 <a href="#connect">Contact</a>
             </nav>
         </div>
@@ -157,34 +39,34 @@
                 <div class="dot"></div>
                 <div class="bar"></div>
                 <div class="tri"></div>
-                <div class="photo"><img src="../../headshot.jpg" alt="KC Adviento-Lee"></div>
+                <div class="photo"><img src="headshot.jpg" alt="KC Adviento-Lee"></div>
             </div>
         </section>
 
         <div class="sec-head"><span class="num">01</span><h2>Four roles</h2></div>
-        <section class="roles">
-            <a class="role gov" href="../../ai-governance/">
+        <section class="hats-grid">
+            <a class="hat gov" href="ai-governance/index.html">
                 <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" fill="#1d4e9e"/></svg>
                 <span class="k">Structure</span>
                 <h3>AI Governance &amp; Risk</h3>
                 <p>Director of Risk &amp; Compliance at Klick Health. Third-party risk, agentic AI agreement review, ISO 27001 and NIST AI RMF.</p>
                 <span class="go">View →</span>
             </a>
-            <a class="role edu" href="../../education/">
+            <a class="hat edu" href="education/index.html">
                 <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#d1362b"/></svg>
                 <span class="k">Community</span>
                 <h3>Education Leadership</h3>
                 <p>Head of Technology &amp; Dean at The Manila Times College of Subic. Campus network, school systems, curriculum.</p>
                 <span class="go">View →</span>
             </a>
-            <a class="role fou" href="../../founder/">
+            <a class="hat fou" href="founder/index.html">
                 <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 L60 60 L4 60 Z" fill="#141414"/></svg>
                 <span class="k">Momentum</span>
                 <h3>Founder</h3>
                 <p>Co-founder &amp; CTO of OJT Connect, serving 2,000+ students and nearly 100 employers.</p>
                 <span class="go">View →</span>
             </a>
-            <a class="role bld" href="../../builder/">
+            <a class="hat bld" href="builder/index.html">
                 <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 52 A28 28 0 0 1 60 52 Z" fill="#f0b323"/></svg>
                 <span class="k">Craft</span>
                 <h3>Builder</h3>
@@ -193,7 +75,7 @@
             </a>
         </section>
 
-        <section class="about">
+        <section class="home-about">
             <div class="label">
                 <h2><span style="color:var(--red)">02</span><br>About</h2>
                 <div class="sw"><i style="background:var(--blue)"></i><i style="background:var(--red);border-radius:50%"></i><i style="background:var(--yellow)"></i></div>
@@ -211,6 +93,7 @@
                 <a class="btn" href="https://ojtconnect.com" target="_blank" rel="noopener noreferrer">OJT Connect ↗</a>
                 <a class="btn" href="https://www.goodreads.com/user/show/23249087-kc-adviento" target="_blank" rel="noopener noreferrer">Goodreads ↗</a>
             </div>
+            <p class="addr">kc.adviento@gmail.com</p>
         </div>
     </section>
     <footer><div class="wrap"><span>© 2026 KC Adviento-Lee</span><span>Form follows function.</span></div></footer>
